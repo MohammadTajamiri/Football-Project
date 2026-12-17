@@ -1,0 +1,18 @@
+# Football Project: everything the database updater, the engine, the notebooks and the Streamlit app need.
+# Python 3.13 recommended (Anaconda/Miniconda).   pip install -r requirements.txt
+# On Apple Silicon Macs, xgboost also needs OpenMP:   brew install libomp
+
+pandas>=2.2,<3
+numpy>=2.1,<3
+pyarrow>=26        # older pyarrow crashes on the Opta shot file (written with Arrow 26)
+scipy>=1.15
+scikit-learn==1.6.1   # pinned: the saved models in Modeling/models were pickled with this version
+xgboost>=3.0
+joblib>=1.4
+plotly>=5.24
+streamlit>=1.45,<2
+matplotlib>=3.10
+seaborn>=0.13
+ipywidgets>=8.1
+jupyter
+tzdata; sys_platform == "win32"
