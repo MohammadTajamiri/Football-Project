@@ -6,8 +6,10 @@ This is the owner's portfolio / learning project.
 
 ## How to work with the owner
 
-- **Ask design questions before building a new piece** (a new tab, feature, model change). Offer 3–4 decisions, each
-  with a recommended option first, so the owner keeps ownership and understands every choice.
+- **Build first, then show the result** (the owner's preference: it's faster). Pick sensible defaults, build and
+  test, then list the design choices you made in plain language so the owner can review and redirect.
+- Ask beforehand only when a choice is blocking, costly to undo (changing the model's features, rewriting
+  `football.db`), or contradicts a decision listed below.
 - Explain choices in plain language (notebook markdown, captions in the app).
 - Keep logic in importable modules (`Modeling/engine/`); notebooks and app views stay thin on top.
 - Don't rework the Streamlit app or the team-style analytics unasked: the owner decides when (they plan to
