@@ -1,0 +1,22 @@
+# Python / OS
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Editor / assistant settings
+.claude/
+
+# Database updater: downloads, backups, logs, in-progress copies
+DataBase/cache/
+DataBase/backups/
+DataBase/logs/
+DataBase/*.updating.db
+DataBase/*.updating.db-journal
+
+# App engine state: 175 MB (over GitHub's 100 MB limit); the app rebuilds it on first start
+Modeling/models/app_state.joblib
+
+# Old app pages kept only as a local backup
+Modeling/_old_pages/
